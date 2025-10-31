@@ -54,7 +54,7 @@ This is for Perl users who want to try Neovim (https://neovim.io/) but are confu
 
 ### See perldoc PLS for details about available configuration parameters.
 
-    The $PATH variable should provide access to pls. Perl Critic integration will be turned off.
+    The $PATH variable should provide access to pls. Perl Critic integration will be turned off by default.
 
 ## > Append the following line to the Neovim config file init.lua:
 
